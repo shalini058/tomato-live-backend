@@ -1,0 +1,17 @@
+{
+    "requested_orders": 200,
+    "riders": 100,
+    "orders_created": 200,
+    "orders_ready": 200,
+    "orders_assigned": 200,
+    "orders_delivered": 200,
+    "duplicate_assignments": 0,
+    "capacity_violations": 0,
+    "offer_conflicts": 0,
+    "average_assignment_seconds": 15.749,
+    "p95_assignment_seconds": 28.508,
+    "duration_seconds": 42.07,
+    "error_count": 0,
+    "errors": [],
+    "result": "PASS"
+}
